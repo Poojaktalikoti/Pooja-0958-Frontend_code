@@ -1,0 +1,10 @@
+# Windows
+AppData/
+Thumbs.db
+Desktop.ini
+
+# Node / React
+node_modules/
+.env
+build/
+dist/
